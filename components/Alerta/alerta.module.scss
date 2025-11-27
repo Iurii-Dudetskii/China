@@ -1,0 +1,64 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  // планшеты
+  .tabletsOnly {
+    display: block;
+  }
+  .alerta {
+    padding: 0px 49px;
+    margin-bottom: 90px;
+  }
+
+  .body {
+    border-radius: 30px;
+    background-color: $chernyy;
+    padding: 30px 34px;
+    background-image: url("/images/Alerta/alertaImgfull.png");
+    background-repeat: no-repeat;
+    background-position: center right;
+    background-size: contain;
+  }
+
+  .text {
+    width: 50%;
+    h2 {
+      font-weight: 500;
+      font-size: 34px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      color: $belyy;
+      margin-bottom: 30px;
+    }
+    h4 {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $svetlo-seryy;
+      margin-bottom: 50px;
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+
+  .body {
+    padding: 67px 112px;
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

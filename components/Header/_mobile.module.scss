@@ -1,0 +1,76 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .header {
+    background-color: #fff;
+    padding: 0 16px;
+    margin-bottom: 55px;
+  }
+
+  .body {
+    background-color: rgb(246, 247, 247);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    h1 {
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 90%;
+      letter-spacing: -0.01em;
+      text-align: center;
+      color: $chernyy;
+      padding: 0 7px 0 8px;
+      span {
+        font-weight: 750;
+        font-size: 28px;
+        line-height: 90%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        color: $chernyy;
+      }
+    }
+
+    .text {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h4 {
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      text-align: center;
+      color: $temno-seryy;
+      padding: 12px 17px;
+    }
+    .goToSoppingButton {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-weight: 500;
+      font-size: 13px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+    }
+    .backGroundWrapper {
+      overflow: hidden;
+      width: 100%;
+      img {
+        width: 220%;
+        object-fit: cover;
+        transform: scale(0.9) translateX(-53%) translateY(5%);
+      }
+    }
+  }
+}

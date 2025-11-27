@@ -1,0 +1,97 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0px 16px;
+    margin-bottom: 55px;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+  }
+
+  .navButtons {
+    display: flex;
+    gap: 8px;
+  }
+
+  .left {
+    .activeButtonArrowLeft {
+      transform: scaleX(-1);
+    }
+  }
+
+  .right {
+    .activeButtonArrowRight {
+      transform: scaleX(-1);
+    }
+  }
+
+  .navButton {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+
+    // Swiper добавляет класс 'swiper-button-disabled' неактивным кнопкам
+    &.swiper-button-disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+  }
+
+  .navButtonActive {
+    background-color: $chernyy;
+    color: #fff;
+
+    &:hover {
+      background-color: #333;
+    }
+
+    &.swiper-button-disabled {
+      background-color: #f5f5f5 !important;
+      color: #ababab !important;
+    }
+  }
+
+  // Стили для самого слайдера
+  .swiper {
+    padding-bottom: 10px; // Немного места снизу, если тени обрезаются
+    overflow: visible !important;
+  }
+
+  .slide {
+    // Очень важный блок для мобильной версии!
+    // Он задает ширину слайда, чтобы был виден следующий
+    width: 70%;
+    max-width: 280px;
+
+    @media (min-width: 1024px) {
+      // На десктопе ширина будет рассчитываться автоматически из slidesPerView: 3
+      width: auto;
+    }
+  }
+}

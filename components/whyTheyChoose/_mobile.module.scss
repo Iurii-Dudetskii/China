@@ -1,0 +1,204 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .whyTheyChooseComponent {
+    background-color: #fff;
+    padding: 0 16px;
+    margin-bottom: 55px;
+  }
+
+  .body {
+    background-color: rgb(246, 247, 247);
+    border-radius: 15px;
+    padding-bottom: 43px;
+  }
+  .text {
+    padding: 50px 19px 0px 19px;
+    margin-bottom: 18px;
+    h2 {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      margin-bottom: 15px;
+    }
+    h3 {
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+    }
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    gap: 15px;
+
+    .group1 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 19px;
+      display: flex;
+      gap: 15px;
+    }
+
+    .group2 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 19px;
+      display: flex;
+      gap: 15px;
+    }
+    .cardPorsent {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 100%;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Porsent.png");
+      background-repeat: no-repeat;
+      background-position: right 240% bottom 80%;
+      background-size: 120%;
+      h2 {
+        margin-bottom: 30px;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $chernyy;
+      }
+      p {
+        padding-top: 15px;
+        width: 60%;
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        color: $seryy;
+      }
+    }
+    .cardTime {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 100%;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Time.jpg");
+      background-repeat: no-repeat;
+      background-position: bottom right;
+      background-size: 65%;
+      h2 {
+        margin-bottom: 30px;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $chernyy;
+      }
+      p {
+        padding-top: 15px;
+        width: 60%;
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        color: $seryy;
+      }
+    }
+    .cardRuler {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 100%;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Ruler.jpg");
+      background-repeat: no-repeat;
+      background-position: right 400% bottom 75%;
+      background-size: 110%;
+      h2 {
+        margin-bottom: 30px;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $chernyy;
+      }
+      p {
+        padding-top: 15px;
+        width: 60%;
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        color: $seryy;
+      }
+    }
+    .cardCamera {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 100%;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Camera.jpg");
+      background-repeat: no-repeat;
+      background-position: right 360% bottom -300%;
+      background-size: 110%;
+      h2 {
+        margin-bottom: 30px;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $chernyy;
+      }
+      p {
+        padding-top: 15px;
+        width: 60%;
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        color: $seryy;
+      }
+    }
+
+    .cardDialog {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 100%;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Dialog.jpg");
+      background-repeat: no-repeat;
+      background-position: right -485% bottom 345%;
+      background-size: 95%;
+      h2 {
+        margin-bottom: 30px;
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $chernyy;
+      }
+      p {
+        padding-top: 15px;
+        width: 60%;
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        color: $seryy;
+      }
+    }
+  }
+}

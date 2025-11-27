@@ -1,0 +1,200 @@
+@import "./variables";
+
+@font-face {
+  font-family: "Involve";
+  src: url(/fonts/Involve/Involve-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involve";
+  src: url(/fonts/Involve/Involve-Medium.ttf) format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involve";
+  src: url(/fonts/Involve/Involve-SemiBold.ttf) format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Involve";
+  src: url(/fonts/Involve/Involve-Bold.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+  font-family: "Nunito", "Involve", "Inter";
+}
+
+ul li {
+  list-style-type: none;
+}
+
+.swiper-wrapper,
+.swiper {
+  z-index: 0 !important;
+}
+
+a,
+label {
+  cursor: pointer;
+}
+
+a {
+  color: unset;
+  text-decoration: none;
+}
+
+u {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: $belyy;
+  background-repeat: no-repeat;
+  background-size: cover; /* Растягиваем градиент */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+small,
+big,
+.small,
+.big,
+div,
+span {
+  color: $main-text-color;
+}
+input {
+  padding: 0 8px;
+}
+
+h2 {
+  font-size: 36px;
+  line-height: 100%;
+}
+.center {
+  padding: 0 $default-center;
+}
+.platform-wrapper {
+  padding: 0 $default-center;
+}
+
+p {
+  font-size: 1.25rem;
+}
+.small {
+  font-size: 1rem;
+}
+.big {
+  font-size: 1.375rem;
+}
+.bold {
+  font-weight: bold;
+}
+
+@media (max-width: $mobile) {
+  .center {
+    padding: 10px 16px;
+  }
+}
+
+// @media (min-width: 1199.98px) {
+//   .center {
+//     padding: 0 calc(50% - 784px);
+//   }
+//   .platform-wrapper {
+//     padding: 0 calc(50% - 784px);
+//   }
+// }
+
+// @media (max-width: $mobile) {
+//   .center {
+//     padding: 0 calc(50% - $half-content-mobile);
+//   }
+//   .platform-wrapper {
+//     padding: 0 calc(50% - $half-content-mobile);
+//   }
+// }
+
+// @media (max-width: calc($full-content-mobile + 2 * $mobile-min-center)) {
+//   .center {
+//     padding: 0 $mobile-min-center;
+//   }
+//   .platform-wrapper {
+//     padding: 0 $mobile-min-center;
+//   }
+// }
+
+// @media (max-width: 1360px) {
+//   html {
+//     font-size: 14px;
+//   }
+// }
+// @media (max-width: 1250px) {
+//   html {
+//     font-size: 13px;
+//   }
+// }
+// @media (max-width: 1100px) {
+//   html {
+//     font-size: 12px;
+//   }
+// }
+// @media (max-width: $mobile) {
+//   html {
+//     font-size: 16px;
+//   }
+// }
+
+.body--lock {
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Prevent accidental horizontal scrolling caused by overflowing elements
+   (useful as a safe default; if you need to find the root cause, see
+   the debugging snippet below). */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* Debugging snippet (run in browser console) to list elements wider than viewport:
+   Array.from(document.querySelectorAll('*')).filter(el => el.scrollWidth > document.documentElement.clientWidth).forEach(el => console.log(el, el.scrollWidth));
+*/

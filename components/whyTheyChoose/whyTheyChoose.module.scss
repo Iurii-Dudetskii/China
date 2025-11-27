@@ -1,0 +1,209 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  // планшеты
+  .tabletsOnly {
+    display: block;
+  }
+  .whyTheyChooseComponent {
+    background-color: #fff;
+    padding: 0px 40px;
+    margin-bottom: 90px;
+  }
+
+  .body {
+    background-color: rgb(246, 247, 247);
+    border-radius: 25px;
+    padding-bottom: 68px;
+  }
+  .text {
+    padding: 68px 28px 0px 28px;
+    margin-bottom: 45px;
+    display: flex;
+    justify-content: space-between;
+
+    h2 {
+      font-weight: 500;
+      font-size: 34px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      margin-bottom: 15px;
+    }
+    h3 {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+    }
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    h2 {
+      margin-bottom: 30px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 100%;
+      text-transform: uppercase;
+      color: $chernyy;
+    }
+    p {
+      padding-top: 15px;
+      width: 60%;
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $seryy;
+    }
+
+    .group1 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 0 28px;
+      width: 100%;
+    }
+
+    .group2 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 0 28px;
+      width: 100%;
+    }
+    .cardPorsent {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 282px;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Porsent.png");
+      background-repeat: no-repeat;
+      background-position: right -135px bottom -40px;
+      background-size: 120%;
+    }
+    .cardTime {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 282px;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Time.jpg");
+      background-repeat: no-repeat;
+      background-position: bottom right;
+      background-size: 65%;
+    }
+    .cardRuler {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 282px;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Ruler.jpg");
+      background-repeat: no-repeat;
+      background-position: right 380% bottom 105%;
+      background-size: 110%;
+    }
+    .cardCamera {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 430px;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Camera.jpg");
+      background-repeat: no-repeat;
+      background-position: right -80% bottom -570%;
+      background-size: 75%;
+    }
+
+    .cardDialog {
+      border-radius: 10px;
+      background-color: $belyy;
+      width: 430px;
+      padding: 25px;
+      background-image: url("/images/whyTheyChoose/Card_Dialog.jpg");
+      background-repeat: no-repeat;
+      background-position: right -45% bottom 395%;
+      background-size: 65%;
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+
+  .text {
+    padding: 68px 110px 0px 110px;
+    margin-bottom: 80px;
+    h2 {
+      font-size: 45px;
+      line-height: 90%;
+    }
+    h3 {
+      font-size: 25px;
+    }
+  }
+
+  .cards {
+    .group1 {
+      padding: 0 108px;
+    }
+
+    .group2 {
+      padding: 0 108px;
+    }
+
+    h2 {
+      font-size: 23px;
+    }
+
+    p {
+      font-size: 19px;
+    }
+
+    .cardPorsent {
+      width: 372px;
+      background-position: right -190px bottom -60px;
+      background-size: 120%;
+    }
+
+    .cardTime {
+      width: 372px;
+      background-position: bottom right;
+      background-size: 65%;
+    }
+    .cardRuler {
+      width: 372px;
+      background-position: right 400% bottom 75%;
+      background-size: 110%;
+    }
+
+    .cardCamera {
+      width: 540px;
+      background-position: right -80% bottom 110%;
+      background-size: 75%;
+    }
+
+    .cardDialog {
+      width: 540px;
+      background-position: right -45% bottom 85%;
+      background-size: 65%;
+    }
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

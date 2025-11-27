@@ -1,0 +1,71 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .weMakeDelivery {
+    padding: 0 16px;
+    margin-bottom: 55px;
+  }
+
+  .body {
+    padding: 50px 19px;
+    background-color: rgb(246, 247, 247);
+    border-radius: 15px;
+  }
+
+  .text {
+    margin-bottom: 9px;
+    h2 {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      margin-bottom: 15px;
+    }
+    h3 {
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      margin-bottom: 26px;
+    }
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    .card {
+      width: 100%;
+      margin-bottom: 25px;
+      border-radius: 15px;
+      background-color: $belyy;
+      padding: 25px;
+      h2 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $chernyy;
+      }
+      p {
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        color: $seryy;
+        margin-bottom: 0;
+      }
+    }
+  }
+}

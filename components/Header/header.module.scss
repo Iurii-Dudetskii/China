@@ -1,0 +1,127 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  .tabletsOnly {
+    display: block;
+  }
+
+  .mobile {
+    display: none;
+  }
+
+  .header {
+    background-color: $belyy;
+    padding: 0 49px;
+  }
+
+  .body {
+    border-radius: 30px;
+    background-color: $svetlo-seryy;
+    padding: 15% 108px;
+    background-image: url("/images/Header/BackgroundHeader.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 80% 10px;
+    .text {
+      width: 40%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    h1 {
+      font-weight: 750;
+      font-size: 38px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      text-align: start;
+      color: $chernyy;
+      span {
+        font-weight: 500;
+        font-size: 38px;
+        line-height: 95%;
+        letter-spacing: -0.01em;
+        text-align: start;
+        color: $chernyy;
+      }
+    }
+    h4 {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $temno-seryy;
+      text-align: start;
+    }
+
+    .goToSoppingButton {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      gap: 20px;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 90%;
+      letter-spacing: -0.01em;
+      width: 90%;
+      height: 50px;
+      img {
+        width: 10%;
+      }
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+
+  .body {
+    background-position: center 5px;
+    padding-bottom: 17%;
+    .goToSoppingButton {
+      width: 400px;
+      gap: 20px;
+      font-size: 27px;
+      height: 50px;
+      img {
+        width: 6%;
+      }
+    }
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+
+  .body {
+    padding: 10% 154px;
+    .text {
+      gap: 60px;
+    }
+    h1 {
+      font-size: 65px;
+      line-height: 90%;
+      span {
+        font-size: 65px;
+        line-height: 90%;
+      }
+    }
+    h4 {
+      font-size: 25px;
+    }
+    .goToSoppingButton {
+      border-radius: 15px;
+      height: 80px;
+    }
+  }
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

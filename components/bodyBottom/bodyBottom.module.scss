@@ -1,0 +1,92 @@
+@import "/styles/variables";
+
+.bodyBottom {
+  background-color: $gray-100;
+  .clouds {
+    background-color: $background-secondary;
+    height: 273px;
+    background-image: url("/images/body/bodyBottom/cloud1.svg"),
+      url("/images/body/bodyBottom/cloud2.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: center 120px, center center;
+    background-size: contain, cover;
+    position: relative;
+  }
+
+  .body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  h2 {
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 120%;
+    text-align: center;
+    color: $text-primary;
+    margin-bottom: 24px;
+  }
+  p {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 144%;
+    text-align: center;
+    color: $text-secondary;
+    margin-bottom: 80px;
+  }
+  img {
+    margin-bottom: 24px;
+  }
+}
+
+// скрываем мобильную версию по умолчанию на десктопах
+.mobile {
+  display: none;
+}
+
+.tabletsOnly {
+  display: none;
+}
+
+// ДЛЯ ШИРОЧАЙШИХ И ДРУГИХ ЭКРАНОВ
+@media (min-width: 1630px) {
+  .headerBody {
+    height: 850px;
+  }
+}
+
+// Импортируем мобильные стили
+@import "_mobile.module.scss";
+
+// Для средних экранов
+@media (min-width: 769px) and (max-width: 1400px) {
+  .desktopOnly {
+    display: none;
+  }
+
+  .tabletsOnly {
+    display: block; /* или flex/inline-block — как тебе нужно */
+  }
+
+  .bodyBottom {
+    width: 100%;
+    .clouds {
+      height: 153px;
+      background-image: url("/images/body/bodyBottom/cloudTabletWhite.svg"),
+        url("/images/body/bodyBottom/cloudTabletBlue.svg");
+      background-position: center 70px, center center;
+      background-repeat: no-repeat, no-repeat;
+    }
+    h2 {
+      font-size: 28px;
+      line-height: 114%;
+    }
+    p {
+      font-size: 16px;
+      line-height: 137%;
+      margin-bottom: 24px;
+    }
+  }
+}

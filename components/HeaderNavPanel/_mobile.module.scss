@@ -1,0 +1,90 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .header {
+    padding-top: 22px;
+  }
+  .navPanelMobile {
+    padding: 22px 16px 0px 16px;
+    background-color: $svetlo-seryy;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding-top: 61px;
+    padding-bottom: 20px;
+  }
+
+  .serchPanel {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+  }
+
+  .starAndBurgerWrapper {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .lupaAndBasketWrapper {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .burger {
+    display: flex;
+    position: relative;
+    z-index: 2;
+    align-items: center;
+    justify-content: flex-end;
+    width: 28px;
+    height: 16px;
+    span {
+      height: 2px;
+      width: 100%;
+      transform: scale(1);
+      background-color: rgb(36, 36, 36);
+      font-weight: 400;
+    }
+  }
+  .burger::before,
+  .burger::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background-color: rgb(36, 36, 36);
+    font-weight: 400;
+
+    transition: all 0.3s ease 0s;
+  }
+  .burger::before {
+    top: 0;
+  }
+  .burger::after {
+    bottom: 0;
+  }
+  .burger.active span {
+    transform: scale(0);
+  }
+  .burger.active::before {
+    top: 50%;
+    transform: rotate(-45deg) translate(0, -50%);
+    background-color: rgb(36, 36, 36);
+  }
+  .burger.active::after {
+    top: 50%;
+    transform: rotate(45deg) translate(0, 50%);
+    background-color: rgb(36, 36, 36);
+  }
+}

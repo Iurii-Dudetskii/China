@@ -1,0 +1,29 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  .tabletsOnly {
+    display: block;
+  }
+
+  .mobile {
+    display: none;
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

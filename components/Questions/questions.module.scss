@@ -1,0 +1,163 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  // планшеты
+  .tabletsOnly {
+    display: block;
+  }
+
+  .mobile {
+    display: none;
+  }
+
+  .body {
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 59px;
+  }
+
+  .text {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    h2 {
+      font-weight: 500;
+      font-size: 34px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      margin-bottom: 15px;
+      width: 50%;
+    }
+    h4 {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      margin-bottom: 19px;
+      width: 40%;
+    }
+  }
+
+  .cards {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    .wrapper {
+      border-radius: 30px;
+      overflow: hidden;
+      width: 100%;
+      img {
+        width: 100%;
+      }
+    }
+    .Questions {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+    }
+    .Question1 {
+      background-color: $svetlo-seryy;
+      padding: 30px 0;
+      border-radius: 15px;
+      width: 32%;
+      .email {
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        color: $seryy;
+        margin-bottom: 10px;
+      }
+
+      .mailAdress {
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        text-align: center;
+        color: $chernyy;
+      }
+    }
+
+    .Question2 {
+      background-color: $svetlo-seryy;
+      padding: 30px 0;
+      border-radius: 15px;
+      width: 32%;
+      .sociales {
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        color: $seryy;
+        margin-bottom: 10px;
+      }
+
+      .number {
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        text-align: center;
+        color: $chernyy;
+      }
+    }
+
+    .Question3 {
+      background-color: $svetlo-seryy;
+      padding: 30px 0;
+      border-radius: 15px;
+      width: 32%;
+      .responce {
+        font-weight: 400;
+        font-size: 13px;
+        line-height: 110%;
+        letter-spacing: -0.01em;
+        text-align: center;
+        color: $seryy;
+        margin-bottom: 10px;
+      }
+
+      .responceTime {
+        font-weight: 500;
+        font-size: 13px;
+        line-height: 100%;
+        text-transform: uppercase;
+        text-align: center;
+        color: $chernyy;
+      }
+    }
+  }
+
+  .questionsButton {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

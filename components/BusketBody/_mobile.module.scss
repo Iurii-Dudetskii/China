@@ -1,0 +1,117 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .body {
+    display: flex;
+    flex-direction: column;
+    padding: 0 12px;
+
+    h2 {
+      font-weight: 500;
+      font-size: 25px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      color: $chernyy;
+      margin-bottom: 25px;
+    }
+    h3 {
+      font-weight: 800;
+      font-size: 22px;
+      line-height: 118%;
+      color: $text-primary;
+    }
+    p {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 137%;
+      color: $text-secondary;
+    }
+  }
+
+  .pathlinks {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 30px;
+    a {
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $seryy;
+    }
+  }
+  .busket {
+    background-color: $svetlo-seryy;
+    padding: 26px 16px;
+    width: 100%;
+  }
+  .cost {
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .promo {
+    display: flex;
+    justify-content: space-between;
+  }
+  .delivery {
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #b3d7eb;
+  }
+
+  .finally {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .payment {
+    background-color: $svetlo-seryy;
+    padding: 40px 27px;
+    margin-right: 0;
+    background: $orange-30;
+    border-radius: 20px;
+
+    h2 {
+      margin-bottom: 24px;
+      color: $belyy;
+      font-weight: 500;
+      font-size: 25px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+    }
+    h3 {
+      color: $belyy;
+    }
+    p {
+      color: $belyy;
+    }
+  }
+
+  .form {
+    padding: 8px 24px;
+    border-radius: 24px;
+    min-width: 230px;
+    width: 100%;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+}

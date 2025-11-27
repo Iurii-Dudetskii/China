@@ -1,0 +1,85 @@
+/* Screen sizes */
+$xxs-screen: 320px;
+$xs-screen: 576px;
+$s-screen: 1359.98px;
+$m-screen: 992px;
+$l-screen: 1200px;
+$xl-screen: 1400px;
+$mobile: 1020px;
+
+// $default-center: 9.17%;
+$default-center: 140px;
+$full-content-desktop: 1568px;
+$half-content-desktop: $full-content-desktop / 2;
+$full-content-mobile: 900px;
+$half-content-mobile: $full-content-mobile / 2;
+$mobile-min-center: 1rem;
+// $mobile: 768px;
+
+/* Typography */
+// $platform-main-font-style: "Inter", sans-serif;
+// $platform-main-font-style: "Unbounded", sans-serif;
+
+$font-family: "Nunito", sans-serif;
+$snow: rgba(252, 251, 253, 1);
+$outer-space: rgba(49, 59, 68, 1);
+$navigation-background: rgba(89, 97, 105, 1);
+$black-coral: rgba(76, 82, 89, 1);
+$black: rgba(30, 30, 30, 1);
+$gray: rgba(155, 161, 160, 1);
+$chernyy: rgb(8, 10, 1);
+$temno-seryy: rgb(64, 64, 64);
+$seryy: #827e7e;
+$svetlo-seryy: rgb(246, 247, 247);
+$belyy: rgb(255, 255, 255);
+$seryy-cifry: rgb(227, 228, 228);
+
+$text-secondary: #3b3b3b;
+$text-primary: #242424;
+$text-primaryinverse: #f1f9fb;
+$main-text-color: rgb(255, 255, 255);
+$card-background: rgba(39, 72, 94, 1);
+$first-color: rgba(54, 226, 255, 1);
+$second-color: rgba(0, 255, 160, 1);
+
+$snow-svg-filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(93deg)
+  brightness(103%) contrast(103%);
+
+$green-button: rgba(0, 255, 160, 1);
+
+$error-background-color: rgba(155, 161, 160, 1);
+$error-text-red: rgba(245, 56, 56, 1);
+$text-padding: 8px;
+
+$white: #fff;
+$gray-10: #fafafa;
+$green-70: #078173;
+$green-90: #0d6d58;
+$gray-30: #f1f1f1;
+$gray-50: #ccc;
+$gray-70: #bfbfbf;
+$gray-90: #b3b3b3;
+$green-10: #9dd5d1;
+$green-30: #009e98;
+$green-50: #18928c;
+$black-10: #415765;
+$black-30: #3c4c57;
+$black-50: #2f3c45;
+$black-70: #272d32;
+$black-90: #1e1c1e;
+$red: #cc0046;
+$red-30: #ff4e71;
+$orange-90: rgb(230, 105, 16);
+$orange-70: rgb(228, 130, 31);
+$orange-50: rgb(250, 162, 86);
+$orange-30: rgb(250, 176, 112);
+$orange-10: rgb(255, 212, 158);
+$background-secondary: #deeff9;
+
+$gray-100: #f0f4f5;
+$gray-200: #3b3b3b;
+$blue-300: #d1e9f6;
+$blue-600: #1b96ca;
+
+// Ну типа это, ну кнопки там, ну того-сего...
+$icon-primary: rgb(27, 150, 202);

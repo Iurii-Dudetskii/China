@@ -1,0 +1,119 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  // планшеты
+  .tabletsOnly {
+    display: block;
+  }
+  .mobile {
+    display: none;
+  }
+
+  .stepsComponent {
+    padding: 0 49px;
+    margin-bottom: 55px;
+  }
+
+  .text {
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: space-between;
+    h2 {
+      font-weight: 500;
+      font-size: 45px;
+      line-height: 90%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+    }
+    h3 {
+      font-weight: 400;
+      font-size: 25px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+    }
+  }
+
+  .body {
+    display: flex;
+    justify-content: space-between;
+    .wrapper {
+      border-radius: 21px;
+      overflow: hidden;
+      width: 60%;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .cards {
+      width: 35%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      .card {
+        display: flex;
+        background-color: $svetlo-seryy;
+        align-items: center;
+        padding: 25px 20px 0 20px;
+        gap: 24px;
+        margin-bottom: 15px;
+        border-radius: 10px;
+        width: 100%;
+        h2 {
+          font-weight: 500;
+          font-size: 64px;
+          line-height: 100%;
+          text-transform: uppercase;
+          color: $seryy-cifry;
+        }
+        .title {
+          font-weight: 500;
+          font-size: 13px;
+          line-height: 100%;
+          text-transform: uppercase;
+          color: $chernyy;
+        }
+        .content {
+          font-weight: 400;
+          font-size: 13px;
+          line-height: 110%;
+          letter-spacing: -0.01em;
+          color: $seryy;
+          margin-bottom: 20px;
+        }
+      }
+      .selectProduct {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+
+  .body {
+    .wrapper {
+      width: 50%;
+    }
+    .cards {
+      width: 45%;
+    }
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

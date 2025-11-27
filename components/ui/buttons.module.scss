@@ -1,0 +1,94 @@
+@import "/styles/variables";
+
+// Базовые стили кнопки
+.button {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  width: 192px;
+  height: 48px;
+
+  // Варианты кнопок
+  &.primaryBlack {
+    font-family: $font-family;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 133%;
+    color: $belyy;
+    background: $chernyy;
+    border: $belyy solid 1px;
+    border-radius: 12px;
+    padding: 12px 10px;
+
+    &:hover {
+      background: $temno-seryy;
+    }
+  }
+
+  &.secondary {
+    background: $orange-50;
+    font-family: $font-family;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 133%;
+    color: $text-primaryinverse;
+
+    &:hover {
+      background: $orange-90;
+    }
+  }
+
+  &.outline {
+    background: transparent;
+    border: 1px solid #94a3b8;
+    color: #1e293b;
+
+    &:hover {
+      border-color: #64748b;
+    }
+  }
+
+  &.text {
+    background: transparent;
+    color: #3b82f6;
+    padding: 0;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  // Размеры
+  &.small {
+    border-radius: 400px;
+    padding: 8px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  &.medium {
+    padding: 8px 16px;
+    font-size: 16px;
+  }
+
+  &.large {
+    height: 80px;
+  }
+
+  &.Carousel {
+    width: 30px;
+    height: 30px;
+  }
+
+  // Состояние disabled
+  &.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}

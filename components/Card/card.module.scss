@@ -1,0 +1,98 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  // планшеты
+  .tabletsOnly {
+    display: block;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    background-color: $svetlo-seryy;
+    border-radius: 30px;
+    padding: 20px;
+  }
+  .imageWrapper {
+    padding-top: 100%; // Создает квадратный контейнер для изображения
+    width: 100%;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 43px;
+    .image {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    flex-grow: 1;
+  }
+
+  .name {
+    font-weight: 500;
+    font-size: 18px;
+    color: $chernyy;
+    line-height: 110%;
+    // Ограничиваем текст двумя строками
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .price {
+    white-space: nowrap; // Не переносить цену на новую строку
+    font-weight: 500;
+    line-height: 90%;
+    letter-spacing: -0.01em;
+    text-align: right;
+    color: $chernyy;
+    font-weight: 500;
+    font-size: 20px;
+  }
+
+  .button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid $chernyy;
+    background-color: $belyy;
+    color: $chernyy;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 90%;
+    letter-spacing: -0.01em;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    &:hover {
+      background-color: $svetlo-seryy;
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

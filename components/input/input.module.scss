@@ -1,0 +1,88 @@
+@import "./styles/variables";
+
+.block {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+}
+
+.border {
+  position: absolute;
+  width: 0.125rem;
+  height: 1rem;
+  bottom: 0;
+  z-index: 0;
+  &:last-child {
+    right: 0;
+  }
+}
+
+.input {
+  margin: 40px 0px;
+  border-radius: 8px;
+  border: 1px solid #b3d7eb;
+  position: relative;
+  background-color: transparent;
+  font-size: 1rem;
+  font-weight: bold;
+  display: block;
+  width: 100%;
+
+  // &:focus ~ label,
+  // &:valid ~ label {
+  //   left: 0.875rem;
+  //   top: -0.0625rem;
+  //   font-size: 0.75rem;
+  //   // color: $input-grey;
+  // }
+  // &:hover ~ label {
+  //   left: 0.875rem;
+  // }
+}
+
+.label {
+  font-size: 1rem;
+  font-weight: bold;
+  position: absolute;
+  pointer-events: none;
+  color: $text-secondary;
+  left: 0.625rem;
+  top: -1.5rem;
+  transition: 0.2s all;
+}
+
+.alt {
+  * {
+    // color: $platform-alt-line-color;
+  }
+  .border {
+    // background-color: $platform-alt-line-color;
+  }
+  .input {
+    // border-color: $platform-alt-line-color;
+  }
+}
+
+.error {
+  * {
+    // color: $input-error;
+  }
+  .border {
+    // background-color: $input-error;
+  }
+  .input {
+    // border-color: $input-error;
+  }
+}
+
+.success {
+  * {
+    // color: $input-success;
+  }
+  .border {
+    // background-color: $input-success;
+  }
+  .input {
+    // border-color: $input-success;
+  }
+}

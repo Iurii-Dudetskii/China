@@ -1,0 +1,122 @@
+@import "/styles/variables";
+
+// Mobile styles first (base layer). Larger screens override below.
+@import "_mobile.module.scss";
+
+@media (min-width: 769px) {
+  .tabletsOnly {
+    display: block;
+  }
+  .mobile {
+    display: none;
+  }
+
+  .full {
+    background-color: $belyy;
+  }
+
+  .navPanel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 52px;
+  }
+
+  .starWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    img {
+      width: 100%;
+      display: flex;
+    }
+  }
+
+  .serchPanel {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 70%;
+  }
+
+  .serchLine {
+    display: flex;
+    border: 1px solid $chernyy;
+    border-radius: 12px;
+    padding: 0px 0px 0px 20px;
+    width: 70%;
+    input {
+      border: none;
+      outline: none;
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      color: $temno-seryy;
+      width: 100%;
+      background-color: transparent;
+    }
+    .imageWrapper {
+      background-color: $chernyy;
+      border-radius: 10px;
+      width: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        width: 40%;
+      }
+    }
+  }
+
+  .catalogLink {
+    background-color: $chernyy;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    p {
+      margin-bottom: 0;
+    }
+  }
+
+  .basketWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    img {
+      width: 40%;
+      display: flex;
+    }
+    p {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 90%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      margin-bottom: 0;
+    }
+  }
+}
+
+@media (min-width: 1400px) {
+  // десктоп
+  .desktopOnly {
+    display: block;
+  }
+}
+
+@media (min-width: 1630px) {
+  // широкие экраны
+  .mobile {
+    display: none;
+  }
+}
+
+@media (min-width: 1930px) {
+  // ультраширокие
+}

@@ -1,0 +1,45 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .alerta {
+    padding: 0 16px;
+    margin-bottom: 55px;
+  }
+
+  .body {
+    border-radius: 7px;
+    background-color: $chernyy;
+    padding: 30px 34px;
+    background-image: url("/images/Alerta/alertaImg.svg");
+    background-repeat: no-repeat;
+    background-position: center right;
+  }
+
+  .text {
+    padding-right: 116px;
+    h2 {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      color: $belyy;
+      margin-bottom: 14px;
+    }
+    h4 {
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $svetlo-seryy;
+      margin-bottom: 30px;
+    }
+  }
+}

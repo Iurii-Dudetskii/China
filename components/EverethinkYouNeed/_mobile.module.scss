@@ -1,0 +1,33 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    .stapsHref {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 95%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      width: 60%;
+    }
+    p {
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      color: $chernyy;
+      padding-top: 17px;
+      margin-bottom: 0;
+      width: 60%;
+    }
+  }
+}

@@ -1,0 +1,14 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+  .wrapper {
+    padding: 0px 12px;
+  }
+}

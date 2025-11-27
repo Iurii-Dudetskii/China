@@ -1,0 +1,34 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .bodyCatalog {
+    width: 100%;
+    padding-top: 60px;
+    padding-left: 16px;
+    padding-right: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    .carusel {
+      display: flex;
+      flex-direction: column;
+      row-gap: 32px;
+      .item {
+        max-width: 303px;
+        img {
+          width: auto;
+        }
+      }
+    }
+  }
+}

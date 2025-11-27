@@ -1,0 +1,126 @@
+@import "../../styles/variables";
+
+@media (max-width: $mobile) {
+  .full {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .container {
+    background-color: $chernyy;
+  }
+
+  .body {
+    padding: 49px 32px;
+  }
+
+  .catalog {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 53px;
+    gap: 14px;
+    h4 {
+      font-weight: 500;
+      font-size: 13px;
+      line-height: 100%;
+      text-transform: uppercase;
+      color: $belyy;
+    }
+    a {
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      color: $belyy;
+      text-decoration: none;
+    }
+  }
+
+  .aboutUs {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 53px;
+    gap: 14px;
+    h4 {
+      font-weight: 500;
+      font-size: 13px;
+      line-height: 100%;
+      text-transform: uppercase;
+      color: $belyy;
+    }
+    a {
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      color: $belyy;
+      text-decoration: none;
+    }
+  }
+
+  .contakts {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 74px;
+    h4 {
+      font-weight: 500;
+      font-size: 13px;
+      line-height: 100%;
+      text-transform: uppercase;
+      color: $belyy;
+      margin-bottom: 25px;
+    }
+    p {
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 100%;
+      letter-spacing: -0.01em;
+      color: $belyy;
+    }
+  }
+
+  .footnote {
+    img {
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $belyy;
+      margin-bottom: 12px;
+    }
+
+    .lastAlert {
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 110%;
+      letter-spacing: -0.01em;
+      color: $seryy;
+    }
+
+    .inputBlock {
+      display: flex;
+      margin-bottom: 12px;
+      width: 95%;
+      input {
+        border: none;
+        border-radius: 4px 0 0 4px;
+        padding: 8px 16px;
+        width: 100%;
+      }
+      .sand {
+        border-radius: 0px 4px 4px 0px;
+        width: 48%;
+      }
+    }
+    .underlineHref {
+      text-decoration: underline;
+    }
+  }
+}
